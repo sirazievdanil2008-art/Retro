@@ -922,9 +922,9 @@
                     Object.values(playerActions).forEach(action => action.stop());
                 }
                 
-                if (barricadeModelLoaded && barricadeModel) {
-                    hoverboardEffect = barricadeModel.clone();
-                    hoverboardEffect.scale.set(0.04, 0.04, 0.04);
+                if (boxModelLoaded && boxModel) {
+                    hoverboardEffect = boxModel.clone();
+                    hoverboardEffect.scale.set(0.25, 0.08, 0.25);
                     hoverboardEffect.position.y = -0.15;
                     hoverboardEffect.rotation.x = 0;
                 } else {
