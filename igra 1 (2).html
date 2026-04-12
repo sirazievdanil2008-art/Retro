@@ -282,8 +282,8 @@
 
         function createBarricade(x, z) {
             let barricade;
-            if (barricadeModelLoaded && barricadeModel) {
-                barricade = barricadeModel.clone();
+            if (boxModelLoaded && boxModel) {
+                barricade = boxModel.clone();
                 barricade.scale.set(0.05, 0.05, 0.05);
                 barricade.rotation.y = Math.PI;
             } else {
