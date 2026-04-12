@@ -280,15 +280,6 @@
             return coin;
         }
 
-        // Бумбокс для баррикад
-        let barricadeModel = null;
-        let barricadeModelLoaded = false;
-        const barricadeLoader = new GLTFLoader();
-        barricadeLoader.load('https://raw.githubusercontent.com/sirazievdanil2008-art/glTF-Sample-Assets/main/Models/BoomBox/glTF-Binary/BoomBox.glb', 
-            (gltf) => { barricadeModel = gltf.scene; barricadeModelLoaded = true; console.log('BoomBox loaded'); },
-            undefined, (error) => { console.warn('BoomBox load error:', error); }
-        );
-
         function createBarricade(x, z) {
             let barricade;
             if (barricadeModelLoaded && barricadeModel) {
